@@ -14,13 +14,13 @@ Este documento descreve os requisitos funcionais e não funcionais para o desenv
    - Explicar os como o processo pode ser efetivado para reduzir o preço pago de energia em 10%.
 
 ### Home Screen
-1. **Botões de Navegação:**
+2. **Botões de Navegação:**
    - Deve apresentar dois botões claramente visíveis que levam para outras páginas do site.
    - Os botões devem ser intitulados de forma descritiva para orientar os usuários.
 
 
 ### Página de Ranking de Usuários
-2. **Exibição de Informações:**
+3. **Exibição de Informações:**
    - Mostrar uma lista dos usuários cadastrados, ordenados por quanto pagam por mês.
    - Incluir informações sobre quanto cada usuário economizou desde que começou a utilizar o site.
    - Destacar os "top users" que mais economizaram.
